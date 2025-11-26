@@ -8,6 +8,7 @@ import clsx from "clsx";
 
 const navLinks = [
   { name: "ABOUT", href: "#about" },
+  { name: "WHAT AWAITS", href: "#what-awaits" },
   { name: "FEAR", href: "#fear" },
   { name: "TESTIMONIAL", href: "#testimonial" },
   { name: "MAP", href: "#map" },

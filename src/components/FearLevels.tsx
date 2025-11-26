@@ -16,7 +16,7 @@ const levels = [
         id: 2,
         title: "TERRIFYING",
         description: "Heart-pounding terror. Jump scares, intense audio, and actors who will get very close.",
-        image: "/images/fear2.jpg",
+        image: "/images/fear-level-2.webp",
         color: "text-orange-500",
         borderColor: "border-orange-900",
     },

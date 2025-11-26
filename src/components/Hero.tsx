@@ -2,18 +2,32 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
+import { useState, useRef } from "react";
+import { Play } from "lucide-react"; // Assuming lucide-react is available, otherwise I'll use a simple SVG or text
 
 export default function Hero() {
+    const [isPlaying, setIsPlaying] = useState(false);
+    const videoRef = useRef<HTMLVideoElement>(null);
+
+    const handlePlay = () => {
+        if (videoRef.current) {
+            videoRef.current.play();
+            setIsPlaying(true);
+        }
+    };
+
     return (
         <section className="relative h-screen w-full overflow-hidden flex items-center justify-center">
             {/* Background Image */}
+            {/* Background Video */}
             <div className="absolute inset-0 z-0">
-                <Image
-                    src="/images/hero.png"
-                    alt="Haunted House"
-                    fill
-                    className="object-cover opacity-60"
-                    priority
+                <video
+                    ref={videoRef}
+                    src="/videos/Video_Feedback_and_Generation.mp4"
+                    className="object-cover w-full h-full opacity-60"
+                    loop
+                    muted
+                    playsInline
                 />
                 <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/20 to-black/90" />
             </div>
@@ -37,10 +51,22 @@ export default function Hero() {
 
                     <div className="flex flex-col md:flex-row items-start md:items-center gap-8 mt-12">
                         <div className="flex gap-4">
-                            <button className="bg-orange-700 hover:bg-orange-600 text-white px-8 py-3 rounded-full font-bold tracking-wider transition-all transform hover:scale-105">
-                                BUY TICKETS NOW
-                            </button>
-                            <button className="border border-gray-400 hover:border-white text-gray-300 hover:text-white px-8 py-3 rounded-full font-bold tracking-wider transition-all">
+                            {!isPlaying ? (
+                                <button
+                                    onClick={handlePlay}
+                                    className="bg-orange-700 hover:bg-orange-600 text-white px-8 py-3 rounded-full font-bold tracking-wider transition-all transform hover:scale-105 flex items-center gap-2"
+                                >
+                                    <Play className="w-5 h-5" /> PLAY TRAILER
+                                </button>
+                            ) : (
+                                <button className="bg-orange-700 hover:bg-orange-600 text-white px-8 py-3 rounded-full font-bold tracking-wider transition-all transform hover:scale-105">
+                                    BUY TICKETS NOW
+                                </button>
+                            )}
+                            <button
+                                onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
+                                className="border border-gray-400 hover:border-white text-gray-300 hover:text-white px-8 py-3 rounded-full font-bold tracking-wider transition-all"
+                            >
                                 LEARN MORE
                             </button>
                         </div>
