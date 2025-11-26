@@ -33,7 +33,7 @@ export default function About() {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.8 }}
-                    className="md:w-1/2 relative h-[400px] rounded-lg overflow-hidden"
+                    className="w-full md:w-1/2 relative h-[400px] rounded-lg overflow-hidden"
                 >
                     <Image
                         src="/images/about-asylum.webp"
