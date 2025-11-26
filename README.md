@@ -1,5 +1,7 @@
 # UMBRA 👻
 
+[![Visit Live Website](https://img.shields.io/badge/Visit%20Live%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://umbra-lemon.vercel.app/)
+
 ![Shadowfall Manor Hero](public/readme_assets/hero.png)
 
 **UMBRA** is a premier haunted house attraction website designed to provide a chilling and immersive user experience. Built with modern web technologies, it features dynamic animations, a spooky atmosphere, and interactive elements to engage potential visitors.
