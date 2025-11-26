@@ -1,12 +1,9 @@
-# Shadowfall Manor 👻
+# UMBRA 👻
 
 ![Shadowfall Manor Hero](public/readme_assets/hero.png)
 
-**Shadowfall Manor** is a premier haunted house attraction website designed to provide a chilling and immersive user experience. Built with modern web technologies, it features dynamic animations, a spooky atmosphere, and interactive elements to engage potential visitors.
+**UMBRA** is a premier haunted house attraction website designed to provide a chilling and immersive user experience. Built with modern web technologies, it features dynamic animations, a spooky atmosphere, and interactive elements to engage potential visitors.
 
-## 🎥 Demo
-
-![Demo Walkthrough](public/readme_assets/demo.webp)
 
 ## ✨ Features
 
@@ -50,8 +47,8 @@ To run this project locally, follow these steps:
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/your-username/shadowfall-manor.git
-    cd shadowfall-manor
+    git clone https://github.com/mutlukurt/UMBRA.git
+    cd UMBRA
     ```
 
 2.  **Install dependencies**:
